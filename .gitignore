@@ -1,0 +1,23 @@
+# --- Dados de Bancos de Dados (IMPORTANTE) ---
+# Ignora as pastas de volume do Docker para não subir o banco de dados inteiro
+pg_data/
+influx_data/
+mysql_data/
+
+# --- Configurações Sensíveis ---
+# Ignora ficheiros de ambiente que contenham passwords
+.env
+*.env
+
+# --- Docker ---
+# Ignora ficheiros temporários ou logs do Docker
+.docker/
+*.log
+
+# --- Visual Studio Code ---
+# Ignora as configurações específicas do teu editor
+.vscode/
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
